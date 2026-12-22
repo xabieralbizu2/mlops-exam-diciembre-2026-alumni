@@ -16,8 +16,8 @@ spec:
     spec:
       containers:
       - name: mlops-exam-api
-        image: [placeholder]
+        image: mlops-exam-api
         ports:
         - name: metrics
-          containerPort: [placeholder] 
+          containerPort: 5500 
 

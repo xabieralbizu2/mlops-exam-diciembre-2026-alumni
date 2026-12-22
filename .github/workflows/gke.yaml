@@ -82,7 +82,7 @@ jobs:
           image-ref: ${{ env.IMAGE_WEB }}
           ignore-unfixed: true
           exit-code: '1'
-          severity: [placeholder]
+          severity: 'HIGH'
           format: 'template'
           template: |
             {{- range . -}}
